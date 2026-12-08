@@ -8,7 +8,8 @@ import urllib.request
 
 URL = "https://mediumquality.ru/natalnayakarta"
 STATE_FILE = "state/last_date.txt"
-INITIAL = "8 НОЯБРЯ"
+#INITIAL = "8 НОЯБРЯ"
+INITIAL = "1 zydfhz"
 REPEATS = int(os.getenv("REPEATS", "14"))
 INTERVAL = 20
 
